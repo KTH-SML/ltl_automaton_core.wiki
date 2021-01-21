@@ -1,9 +1,11 @@
 # Transition system definition
 The final transition system is built from one or more action models. Those action models are also transition systems and doing their cartesian graph product gives the final transition system.
 
-As the final transition system, each individual action model transition system is discrete, finite, and can be deterministic or not. The input on each transition is an action that can be carried out by the agent.
+As the final transition system, each individual action model transition system is discrete, finite, and deterministic. The input on each transition is an action that can be carried out by the agent.
 
 The number of individual transition systems used to build the FTS is not limited, but the growing complexity of adding transition models can impact performance prohibitively. Each final transition system state is a combination (as a list) of state from each individual transition system (TS1_state, TS2_state,...).
+
+In addition, each action (transition) had a guard formula. A guard formula is an LTL expression that will evaluated against the node label when building the final transition system's transitions. The guard formula can therefor be used to restrict some action to being only available from some nodes. For example in a transition system built from a region transition system with a "r5" node, and a load transition system with action "drop", using the guard "r5" for the action "drop" would only make this transition available at region "r5".
 
 ## Example 
 As an example, a final transition system could be the product of a transition system describing the agent position as a named 2D region with a transition system describing the agent load state as either loaded or unloaded. The transition between each state would then be either a "go to region" action or a "pick/drop" action.
@@ -57,6 +59,7 @@ actions:
         # action type, not used by planner but by the agent node
         type: "move"
         weight: 10
+        guard: "1" # guard formula, leave to "1" for the action to be available at all node, or use LTL formula to restrict it
         # attributes dictionary, used by the agent node but not the planner node (contain additional information on the state, format can vary
         attr: ...
     ...
