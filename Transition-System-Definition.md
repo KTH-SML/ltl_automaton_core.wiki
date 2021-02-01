@@ -10,7 +10,7 @@ In addition, each action (transition) had a guard formula. A guard formula is an
 ## Example 
 As an example, a final transition system could be the product of a transition system describing the agent position as a named 2D region with a transition system describing the agent load state as either loaded or unloaded. The transition between each state would then be either a "go to region" action or a "pick/drop" action.
 
-<a href="url"><img src="../blob/main/documentation/pictures/fts_build_example.jpg" align="center" height="990" width="700"/></a>
+<a href="url"><img src="https://github.com/KTH-SML/ltl_automaton_core/blob/main/documentation/pictures/fts_build_example.jpg" align="center" height="990" width="700"/></a>
 
 **Example transition system built from two transition systems**
 
