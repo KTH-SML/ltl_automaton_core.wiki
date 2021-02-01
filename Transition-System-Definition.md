@@ -14,7 +14,7 @@ As an example, a final transition system could be the product of a transition sy
 
 **Example transition system built from two transition systems**
 
-A series of standard transition systems (2D regions,...) are already provided by the package [ltl_automaton_std_transition_systems](.../blob/mainltl_automaton_std_transition_systems).
+A series of standard transition systems (2D regions,...) are already provided by the package [ltl_automaton_std_transition_systems](.../.../blob/main/ltl_automaton_std_transition_systems).
 
 ## Writing the transition system config file
 The transition system textfile has to be loaded as a string to the ROS parameter server (the same way as a robot description textfile). To do so, the following line needs to be included in the launch file (replacing the example file location by the proper transition system file):
