@@ -1,6 +1,6 @@
 # LTL formula
 ## Hard & Soft Tasks
-The LTL planner can use both a soft and hard task. At least one is required to run the node. The hard task will always be enforced by the plan while the soft task will be enforced or not depending on the beta variable.
+The LTL planner can use both a soft and hard task. At least one is required to run the node. The hard task will always be satisfied by the plan while the soft task will be satisfied or not depending on the beta variable.
 
 Due to the LTL syntax (see further down) and XML using the same characters, writing the hard and soft task directly in a launch file can cause troubles. The recommended approach is use YAML files and load their content as parameters:
 
